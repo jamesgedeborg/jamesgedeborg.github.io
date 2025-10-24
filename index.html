@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>James Gedeborg — Welcome</title>
+    <meta name="description" content="Welcome to James Gedeborg's personal website. Discover projects, contact info, and more." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Home">James Gedeborg</a>
+            <ul class="nav-list" role="menubar">
+                <li role="none"><a role="menuitem" href="#about">About</a></li>
+                <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+                <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home" class="hero" role="main">
+        <div class="container hero-card" aria-labelledby="welcome-heading">
+            <div class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JG logo">
+                    <defs>
+                        <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                            <stop offset="0" stop-color="#6EE7B7" />
+                            <stop offset="1" stop-color="#3B82F6" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="60" cy="60" r="58" fill="url(#g)" />
+                    <text x="50%" y="56%" text-anchor="middle" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto" font-size="48" fill="#04263b" font-weight="700">JG</text>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <h1 id="welcome-heading">Welcome — I'm James Gedeborg</h1>
+                <p class="lead">I build practical, well-crafted software and websites. This is a small corner of the web where I share projects, ideas, and ways to get in touch.</p>
+
+                <p class="actions">
+                    <a class="btn primary" href="#projects">See Projects</a>
+                    <a class="btn ghost" href="#contact">Get in Touch</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About</h2>
+            <p>Hi — I'm James. I enjoy solving problems with software, learning new technologies, and shipping things people find useful. This site highlights some projects and ways to connect.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="section alt">
+        <div class="container">
+            <h2>Highlighted Projects</h2>
+            <ul class="project-list">
+                <li><strong>Project One</strong> — A brief one-line description. <a href="#">View</a></li>
+                <li><strong>Project Two</strong> — A brief one-line description. <a href="#">View</a></li>
+                <li><strong>Project Three</strong> — A brief one-line description. <a href="#">View</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p>If you'd like to reach out: <a href="mailto:hello@jamesgedeborg.com">hello@jamesgedeborg.com</a></p>
+            <p>Or find me on <a href="https://github.com/jamesgedeborg" target="_blank" rel="noopener">GitHub</a>.</p>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year"></span> James Gedeborg — Built with care.</small>
+        </div>
+    </footer>
+
+    <script>// small progressive enhancement
+    document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
